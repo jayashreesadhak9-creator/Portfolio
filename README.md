@@ -1,4 +1,4 @@
-# ayashree Sadhak
+# Jayashree Sadhak
 
 Second-year BSc student connecting wet-lab cellular agriculture with computational drug discovery.
 
