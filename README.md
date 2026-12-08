@@ -1,13 +1,5 @@
 # Jayashree Sadhak
 
-Second-year BSc student connecting wet-lab cellular agriculture with computational drug discovery.
+ Portfolio Website
 
-Mysore, Karnataka, India. Looking for an internship and hands-on training.
-
-About
-
-I study Biochemistry, Microbiology and Biotechnology, and I'm most interested in the space where experimental genomics meets computational modeling. I'm building the bench skills to produce data and the coding skills to make sense of it.
-
-Education
-
-BSc in Biochemistry, Microbiology and Biotechnology JSS College of Arts, Commerce and Science, Mysuru July 2025 to April 2028
+Personal portfolio of Jayashree Sadhak, a BSc Biochemistry, Microbiology and Biotechnology student in Mysuru, Karnataka, India. The site is a single page covering her lab work (cellular agriculture), computational drug discovery skills, education, certifications, languages and contact details.
